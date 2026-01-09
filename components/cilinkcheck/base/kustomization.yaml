@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:         
+  argocd/app-name: cilinkcheck
+  janus-idp.io/tekton: cilinkcheck
+  backstage.io/kubernetes-id: cilinkcheck
+  backstage.io/kubernetes-namespace: tssc-app 
+  app.kubernetes.io/part-of: cilinkcheck
+resources:
+  - deployment.yaml
+  - route.yaml
+  - service.yaml
